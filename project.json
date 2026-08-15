@@ -1,0 +1,8 @@
+{
+  "category": "ml",
+  "name": "fish-freshness-classification",
+  "title": "Fish Freshness Classification",
+  "description": "Classifies fish freshness levels using image classification techniques.",
+  "stack": "Python, TensorFlow, Keras, Gradio",
+  "kind": "python"
+}
